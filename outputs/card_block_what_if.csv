@@ -1,0 +1,16 @@
+Card Type,Order,Detection Delay,Frauds Prevented,Fraud Amount Prevented USD,Total Frauds,Total Fraud Amount USD
+Credit,1,Instant,3803,386442.84,4490,472193.14
+Credit,2,1 hour,3580,360820.48,4490,472193.14
+Credit,3,24 hours,2677,246301.51,4490,472193.14
+Credit,4,7 days,1519,143249.55,4490,472193.14
+Credit,5,30 days,1107,117194.17,4490,472193.14
+Debit,1,Instant,6276,671801.85,7464,839885.36
+Debit,2,1 hour,5851,615499.71,7464,839885.36
+Debit,3,24 hours,4256,411429.05,7464,839885.36
+Debit,4,7 days,2382,225688.63,7464,839885.36
+Debit,5,30 days,1818,187431.57,7464,839885.36
+Debit (Prepaid),1,Instant,1181,133700.54,1378,157570.28
+Debit (Prepaid),2,1 hour,1109,122218.94,1378,157570.28
+Debit (Prepaid),3,24 hours,806,79927.52,1378,157570.28
+Debit (Prepaid),4,7 days,439,45580.63,1378,157570.28
+Debit (Prepaid),5,30 days,370,41194.63,1378,157570.28
