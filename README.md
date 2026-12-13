@@ -29,4 +29,7 @@ Raw data is not stored in this repo (too large). Download it from Kaggle.
 Python (pandas, pyarrow) in Google Colab · Tableau Public · GitHub
 
 ## Key findings
-_To be added._
+Predictive: a model using card-history signals catches about 69% of fraud dollars while flagging only 0.5% of transactions, even after fraud moved overseas. A fixed "online" rule caught only 3%.
+Prescriptive: with a $5 cost per alert, the best policy is to flag the riskiest 0.5%, which saves about 50% of fraud losses.
+Why step-up, not decline: about 1 in 6 alerts (~16% precision) is real fraud, so the right action is a quick extra check (a one-time code or app confirmation). Flat declines would block too many good customers.
+Keep retraining: fraud patterns shift (online in 2010–2016, foreign in 2018–2019), so retrain the model regularly. That's also why real-time scoring matters: Phase 5 showed that speed is what saves money.
